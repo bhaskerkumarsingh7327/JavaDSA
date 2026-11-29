@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0200-number-of-islands) |
 | [0300-longest-increasing-subsequence](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0347-top-k-frequent-elements) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0133-clone-graph](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0110-balanced-binary-tree) |
 | [0133-clone-graph](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -387,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0733-flood-fill) |
 ## Graph Theory
 |  |
@@ -401,4 +405,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0207-course-schedule) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
