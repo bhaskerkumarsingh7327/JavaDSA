@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0733-flood-fill) |
 | [0973-k-closest-points-to-origin](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0973-k-closest-points-to-origin) |
+| [0994-rotting-oranges](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0994-rotting-oranges) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1751-maximum-number-of-events-that-can-be-attended-ii](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/1751-maximum-number-of-events-that-can-be-attended-ii) |
 | [2054-two-best-non-overlapping-events](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/2054-two-best-non-overlapping-events) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0322-coin-change](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0322-coin-change) |
 | [0733-flood-fill](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0994-rotting-oranges) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -392,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0994-rotting-oranges) |
 ## Graph Theory
 |  |
 | ------- |
