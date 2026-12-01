@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0621-task-scheduler) |
+| [0721-accounts-merge](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0721-accounts-merge) |
 | [0981-time-based-key-value-store](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0981-time-based-key-value-store) |
 ## Linked List
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0451-sort-characters-by-frequency) |
 | [0516-longest-palindromic-subsequence](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0516-longest-palindromic-subsequence) |
+| [0721-accounts-merge](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0721-accounts-merge) |
 | [0981-time-based-key-value-store](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/1143-longest-common-subsequence) |
 ## Stack
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0704-binary-search) |
+| [0721-accounts-merge](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0733-flood-fill) |
 | [0973-k-closest-points-to-origin](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0994-rotting-oranges) |
@@ -181,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0658-find-k-closest-elements) |
+| [0721-accounts-merge](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0721-accounts-merge) |
 | [0973-k-closest-points-to-origin](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0973-k-closest-points-to-origin) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1751-maximum-number-of-events-that-can-be-attended-ii](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/1751-maximum-number-of-events-that-can-be-attended-ii) |
@@ -247,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0322-coin-change](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0322-coin-change) |
+| [0721-accounts-merge](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0994-rotting-oranges) |
 ## Knapsack Problem
@@ -335,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0572-subtree-of-another-tree) |
+| [0721-accounts-merge](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0733-flood-fill) |
 ## Binary Tree
 |  |
@@ -412,4 +418,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0200-number-of-islands) |
+| [0721-accounts-merge](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0721-accounts-merge) |
 <!---LeetCode Topics End-->
