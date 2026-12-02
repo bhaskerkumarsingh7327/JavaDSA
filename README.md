@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0208-implement-trie-prefix-tree) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0053-maximum-subarray) |
+| [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0139-word-break](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0139-word-break) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
 | [0494-target-sum](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0494-target-sum) |
 ## Bucket Sort
 |  |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0110-balanced-binary-tree) |
@@ -398,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0994-rotting-oranges) |
