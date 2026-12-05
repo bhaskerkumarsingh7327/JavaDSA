@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0033-search-in-rotated-sorted-array) |
+| [0039-combination-sum](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0039-combination-sum) |
 | [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
 | [0494-target-sum](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0494-target-sum) |
 ## Bucket Sort
