@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0146-lru-cache) |
+| [0169-majority-element](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0347-top-k-frequent-elements) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0139-word-break](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0169-majority-element](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0200-number-of-islands) |
 | [0300-longest-increasing-subsequence](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0300-longest-increasing-subsequence) |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0015-3sum) |
+| [0169-majority-element](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0451-sort-characters-by-frequency) |
@@ -200,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0451-sort-characters-by-frequency) |
@@ -241,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0169-majority-element](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0973-k-closest-points-to-origin) |
 ## Longest Increasing Subsequence
@@ -442,4 +447,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0127-word-ladder) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
