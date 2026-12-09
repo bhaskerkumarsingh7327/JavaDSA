@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0090-subsets-ii](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0139-word-break](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0090-subsets-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
+| [0090-subsets-ii](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0090-subsets-ii) |
 | [0494-target-sum](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0494-target-sum) |
 ## Bucket Sort
 |  |
