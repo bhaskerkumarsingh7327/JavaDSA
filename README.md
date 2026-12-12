@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0127-word-ladder) |
+| [0131-palindrome-partitioning](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0224-basic-calculator](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0224-basic-calculator) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0072-edit-distance) |
+| [0131-palindrome-partitioning](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0300-longest-increasing-subsequence) |
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0131-palindrome-partitioning) |
 | [0494-target-sum](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0494-target-sum) |
 ## Bucket Sort
 |  |
