@@ -465,4 +465,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0169-majority-element) |
+## Database
+|  |
+| ------- |
+| [0196-delete-duplicate-emails](https://github.com/bhaskerkumarsingh7327/JavaDSA/tree/master/0196-delete-duplicate-emails) |
 <!---LeetCode Topics End-->
